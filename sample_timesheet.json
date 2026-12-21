@@ -1,0 +1,28 @@
+{
+  "client_name": "Sample Client",
+  "employee_name": "Jane Example",
+  "employee_title": "Home Health Aide",
+  "employee_titles": [],
+  "week_start": "10-19-2025",
+  "week_end": "10-25-2025",
+  "entries": [
+    { "day": "Sunday", "date": "10-19-2025", "shifts": [] },
+    { "day": "Monday", "date": "10-20-2025", "shifts": [
+      { "start": "08:00AM", "end": "12:00PM" },
+      { "start": "01:00PM", "end": "05:30PM" }
+    ] },
+    { "day": "Tuesday", "date": "10-21-2025", "shifts": [ { "start": "08:00AM", "end": "04:00PM" } ] },
+    { "day": "Wednesday", "date": "10-22-2025", "shifts": [ { "start": "09:00AM", "end": "03:00PM" } ] },
+    { "day": "Thursday", "date": "10-23-2025", "shifts": [ { "start": "08:00AM", "end": "04:00PM" } ] },
+    { "day": "Friday", "date": "10-24-2025", "shifts": [ { "start": "10:00PM", "end": "06:00AM" } ] },
+    { "day": "Saturday", "date": "10-25-2025", "shifts": [] }
+  ],
+  "signatures": {
+    "employee_signature": "Jane Example",
+    "employee_signature_date": "10-25-2025",
+    "supervisor_signature": "Sam Supervisor",
+    "supervisor_signature_date": "10-25-2025"
+  },
+  "employee_email": "jane@example.com",
+  "employee_phone": "555-0100"
+}

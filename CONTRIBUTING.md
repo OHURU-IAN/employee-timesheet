@@ -1,12 +1,12 @@
 # Contributing
 
-**Employee Weekly Timesheet** is proprietary software (see [LICENSE](LICENSE)).
-It is **not** an open-source project and is **not** open to public contributions.
+**Employee Weekly Timesheet** is public to read but not open source (see
+[LICENSE](LICENSE)). It is built for a specific client, so it is **not** open to
+outside contributions.
 
-- External pull requests, forks, and code reuse are **not** accepted.
-- The source is provided for authorized use only; copying or reusing it without
-  written permission is prohibited.
-- If you are an authorized collaborator, please coordinate any changes directly
-  with the owner before committing.
+- Pull requests from outside contributors are not accepted.
+- Bug reports and suggestions are welcome as GitHub issues. Report security or
+  privacy problems privately, as described in [SECURITY.md](SECURITY.md).
+- Reusing the code elsewhere needs written permission.
 
 For questions or permission requests, contact: **ohuruian@gmail.com**

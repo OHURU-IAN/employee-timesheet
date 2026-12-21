@@ -22,7 +22,7 @@ cleanly on a single **A3** page across Chrome, Firefox, and Safari.
 | `timesheet_template.html` | Template used to generate filled sheets |
 | `generate_timesheet.py` | Generates an HTML timesheet from a JSON file |
 | `timesheet_schema.json` | JSON schema for the input data |
-| `sample_timesheet_agnes_2025-10-19.{html,json}` | Example sheet and data |
+| `sample_timesheet.{html,json}` | Example sheet and data (fictional employee and client) |
 
 ## Generating a sheet
 
@@ -32,7 +32,9 @@ python generate_timesheet.py data.json -o output.html
 
 ## License
 
-**Proprietary — All Rights Reserved.** See [LICENSE](LICENSE). This code may not
-be copied, reused, or redistributed without written permission.
+**All rights reserved.** The source is public so it can be read, but it is not
+open source: copying, reuse or redistribution needs written permission. The Aimex
+Homecare Services name, logos and contact details belong to that business. See
+[LICENSE](LICENSE).
 
 © 2025–2026 Ian Ohuru (OHURU-IAN). Contact: ohuruian@gmail.com
