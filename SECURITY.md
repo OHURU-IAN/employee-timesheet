@@ -1,8 +1,7 @@
 # Security Policy
 
-**Employee Weekly Timesheet** is proprietary software. See the [LICENSE](LICENSE)
-for usage terms. Viewing the page source does not grant any right to copy or
-reuse the code.
+**Employee Weekly Timesheet** is public to read but not open source. See the
+[LICENSE](LICENSE) for usage terms.
 
 ## Reporting a vulnerability
 

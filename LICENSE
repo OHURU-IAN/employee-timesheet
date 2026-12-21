@@ -1,31 +1,29 @@
-Copyright (c) 2025-2026 Ian Ohuru (OHURU-IAN). All Rights Reserved.
+Copyright (c) 2025-2026 Ian Ohuru (OHURU-IAN). All rights reserved.
 
-PROPRIETARY AND CONFIDENTIAL
+This repository is public so its source code can be viewed, for example as part
+of the author's portfolio. It is not open-source software, and no license to
+use it is granted beyond what is stated here.
 
-This software and its source code (the "Software"), including but not limited
-to the HTML, CSS, JavaScript, Python, images, and all other files contained in
-this repository, are the proprietary and confidential property of the copyright
-holder named above.
+You may:
+  - view and read the source code on GitHub and in your web browser; and
+  - use the GitHub features that GitHub's Terms of Service allow for public
+    repositories, such as viewing and forking on GitHub.
 
-No part of the Software may be copied, reproduced, modified, adapted,
-translated, published, distributed, displayed, transmitted, sold, licensed,
-sublicensed, reverse-engineered, decompiled, or used to create derivative
-works, in whole or in part, by any person or entity, by any means or in any
-form, without the prior express written permission of the copyright holder.
+You may not, without the prior written permission of the copyright holder:
+  - copy, modify, distribute, sell, sublicense or host the code, in whole or in
+    part, outside of those GitHub features; or
+  - use it, or works derived from it, in your own products or services.
 
-Viewing this material because it is served to a web browser does NOT grant any
-right to copy, reuse, or redistribute it. All rights not expressly granted in
-writing are reserved.
-
-Unauthorized use, reproduction, or distribution of the Software, or any portion
-of it, may result in civil and criminal liability and will be prosecuted to the
-maximum extent permitted by law.
+Third-party names and marks: "Aimex Homecare Services", its logos and artwork
+(header-aimex.png, footer-aimex.png) and its contact details belong to Aimex
+Homecare Services. They appear here because this timesheet was built for that
+business. Nothing in this repository grants any right to use them.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
-FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT
-HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN
-ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION
-WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-For licensing or permission requests, contact: ohuruian@gmail.com
+For permission requests, contact: ohuruian@gmail.com

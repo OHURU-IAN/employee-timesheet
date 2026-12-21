@@ -1,7 +1,7 @@
 # Employee Weekly Timesheet generator
-# Copyright (c) 2025-2026 Ian Ohuru (OHURU-IAN). All Rights Reserved.
-# PROPRIETARY AND CONFIDENTIAL. Unauthorized copying, reproduction, or reuse of
-# this code, in whole or in part, is prohibited. See the LICENSE file.
+# Copyright (c) 2025-2026 Ian Ohuru (OHURU-IAN). All rights reserved.
+# Public to view, not open source: copying or reuse needs written permission.
+# See the LICENSE file.
 # Contact: ohuruian@gmail.com
 
 import argparse
